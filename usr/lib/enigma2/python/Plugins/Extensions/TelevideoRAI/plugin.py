@@ -17,6 +17,7 @@ from twisted.internet import reactor
 import os
 import urllib.request
 from . import _
+from .updater import UpdateNotifier
 
 configFile = '/usr/lib/enigma2/python/Plugins/Extensions/TelevideoRAI/page.txt'
 
@@ -120,6 +121,7 @@ class PictureScreen(Screen):
 
         self.readFile()
         self.onLayoutFinish.append(self.LoadPage)
+        self.onLayoutFinish.append(UpdateNotifier(self).start)
 
     def readFile(self):
         try:

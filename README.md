@@ -1,7 +1,7 @@
 # 📺 TelevideoRAI — Plugin Televideo per Enigma2
 
 [![GitHub repo](https://img.shields.io/badge/GitHub-Belfagor2005%2FTelevideoRAI-blue)](https://github.com/Belfagor2005/TelevideoRAI)
-[![Version](https://img.shields.io/badge/versione-v1.0-brightgreen)]()
+[![Version](https://img.shields.io/badge/versione-v1.1-brightgreen)]()
 [![License](https://img.shields.io/badge/licenza-GPL%20v3-lightgrey)]()
 
 Plugin per decoder Enigma2 (OpenATV, OpenPLi, OpenBH, ecc.) che permette di consultare le pagine del Televideo RAI in tempo reale direttamente sul televisore. Scarica le immagini ufficiali in alta risoluzione e si adatta automaticamente alla risoluzione del tuo schermo.

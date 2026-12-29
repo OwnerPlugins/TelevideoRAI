@@ -11,7 +11,7 @@ __author__ = "Lululla"
 __email__ = "ekekaz@gmail.com"
 __copyright__ = "Copyright (c) 2024 Lululla"
 __license__ = "GPL-v2"
-__version__ = "1.0"
+__version__ = "1.1"
 DEBUG = True
 
 descplug = 'TelevideoRAI v.%s' % __version__

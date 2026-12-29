@@ -1,8 +1,8 @@
 #!/bin/bash
 ## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/TelevideoRAI/main/installer.sh -O - | /bin/sh
 
-version='3.3'
-changelog='Porting pyhon3'
+version='1.1'
+changelog='- Popup when a new version is available'
 
 TMPPATH=/tmp/TelevideoRAI-install
 FILEPATH=/tmp/TelevideoRAI-main.tar.gz
@@ -10,9 +10,9 @@ FILEPATH=/tmp/TelevideoRAI-main.tar.gz
 echo "Starting TelevideoRAI installation..."
 
 if [ ! -d /usr/lib64 ]; then
-    PLUGINPATH=/usr/lib/enigma2/python/Plugins/Extensions/M3UConverter
+    PLUGINPATH=/usr/lib/enigma2/python/Plugins/Extensions/TelevideoRAI
 else
-    PLUGINPATH=/usr/lib64/enigma2/python/Plugins/Extensions/M3UConverter
+    PLUGINPATH=/usr/lib64/enigma2/python/Plugins/Extensions/TelevideoRAI
 fi
 
 cleanup() {
@@ -112,11 +112,11 @@ fi
 echo "Installing plugin files..."
 mkdir -p "$PLUGINPATH"
 
-if [ -d "$TMPPATH/TelevideoRAI-main/usr/lib/enigma2/python/Plugins/Extensions/M3UConverter" ]; then
-    cp -r "$TMPPATH/TelevideoRAI-main/usr/lib/enigma2/python/Plugins/Extensions/M3UConverter"/* "$PLUGINPATH/" 2>/dev/null
+if [ -d "$TMPPATH/TelevideoRAI-main/usr/lib/enigma2/python/Plugins/Extensions/TelevideoRAI" ]; then
+    cp -r "$TMPPATH/TelevideoRAI-main/usr/lib/enigma2/python/Plugins/Extensions/TelevideoRAI"/* "$PLUGINPATH/" 2>/dev/null
     echo "Copied from standard plugin directory"
-elif [ -d "$TMPPATH/TelevideoRAI-main/usr/lib64/enigma2/python/Plugins/Extensions/M3UConverter" ]; then
-    cp -r "$TMPPATH/TelevideoRAI-main/usr/lib64/enigma2/python/Plugins/Extensions/M3UConverter"/* "$PLUGINPATH/" 2>/dev/null
+elif [ -d "$TMPPATH/TelevideoRAI-main/usr/lib64/enigma2/python/Plugins/Extensions/TelevideoRAI" ]; then
+    cp -r "$TMPPATH/TelevideoRAI-main/usr/lib64/enigma2/python/Plugins/Extensions/TelevideoRAI"/* "$PLUGINPATH/" 2>/dev/null
     echo "Copied from lib64 plugin directory"
 elif [ -d "$TMPPATH/TelevideoRAI-main/usr" ]; then
     # Copy entire usr tree
